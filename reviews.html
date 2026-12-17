@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Reviews | Page &amp; Reel</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <style>
+      .movie-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+      }
+
+      .movie-card {
+        background-color: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+      }
+
+      .movie-banner {
+        height: 95px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.6rem;
+        color: #ffffff;
+      }
+
+      .banner-scifi {
+        background: linear-gradient(
+          135deg,
+          #111927 0%,
+          #1d2b44 60%,
+          #2a3f63 100%
+        );
+      }
+
+      .banner-mystery {
+        background: linear-gradient(135deg, #5c1d09 0%, #c2410c 100%);
+      }
+
+      .banner-animation {
+        background: linear-gradient(135deg, #111827 0%, #0f766e 100%);
+      }
+
+      .banner-drama {
+        background: linear-gradient(
+          135deg,
+          #182232 0%,
+          #312e81 60%,
+          #1d4ed8 100%
+        );
+      }
+
+      .banner-doc {
+        background: linear-gradient(135deg, #1f2937 0%, #3f6212 100%);
+      }
+
+      .banner-romance {
+        background: linear-gradient(135deg, #4c1d4b 0%, #9d174d 100%);
+      }
+
+      .banner-action {
+        background: linear-gradient(135deg, #27272a 0%, #7f1d1d 100%);
+      }
+
+      .banner-fantasy {
+        background: linear-gradient(
+          135deg,
+          #090d16 0%,
+          #1d4ed8 55%,
+          #06b6d4 100%
+        );
+      }
+
+      .movie-body {
+        padding: 1rem 1rem 0.75rem;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+
+      .movie-body-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .movie-title {
+        font-size: 1.15rem;
+        color: #0f172a;
+      }
+
+      .movie-desc {
+        color: #475569;
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+        flex: 1;
+      }
+
+      .movie-footer {
+        border-top: 1px solid #e2e8f0;
+        padding-top: 0.5rem;
+        font-size: 0.75rem;
+        font-style: italic;
+        color: #64748b;
+      }
+
+      @media (max-width: 600px) {
+        .movie-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .movie-card {
+          min-width: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a href="index.html" class="brand-logo">🎬 Page &amp; Reel Club 📖</a>
+        <p class="tagline">
+          Where Great Stories Meet Honest Reviews — Movies &amp; Books
+        </p>
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li>
+            <a href="reviews.html" class="nav-link active">Movie Reviews</a>
+          </li>
+          <li><a href="bookshelf.html" class="nav-link">Book Shelf</a></li>
+          <li><a href="suggest.html" class="nav-link">Suggest a Title</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="container">
+        <section class="page-header">
+          <h1>Club Movie Reviews</h1>
+        </section>
+
+        <p class="page-intro">
+          Read our members' spoiler-free reviews and star ratings from recent
+          weekend screenings.
+        </p>
+
+        <section class="movie-grid" aria-label="Movie Reviews">
+          <article class="movie-card">
+            <div class="movie-banner banner-scifi" aria-hidden="true">🔭</div>
+            <div class="movie-body">
+              <div class="movie-body-top">
+                <span class="genre-tag">SCI-FI • 2025</span>
+                <span class="rating-badge">★★★★★ 4.9/5</span>
+              </div>
+              <h2 class="movie-title">The Glass Observatory</h2>
+              <p class="movie-desc">
+                Stunning cinematography paired with genuine heart. The
+                soundtrack builds unforgettable tension without relying on loud
+                explosions.
+              </p>
+              <div class="movie-footer">
+                Reviewed by Alex M. • Runtime: 2h 08m
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="movie-banner banner-mystery" aria-hidden="true">🔍</div>
+            <div class="movie-body">
+              <div class="movie-body-top">
+                <span class="genre-tag">MYSTERY • 2024</span>
+                <span class="rating-badge">★★★★☆ 4.4/5</span>
+              </div>
+              <h2 class="movie-title">Clockwork Express</h2>
+              <p class="movie-desc">
+                A clever whodunit set aboard a snowbound mountain train. Every
+                passenger has a secret, and the final twist kept our whole club
+                guessing!
+              </p>
+              <div class="movie-footer">
+                Reviewed by Priya S. • Runtime: 1h 54m
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="movie-banner banner-animation" aria-hidden="true">
+              🏮
+            </div>
+            <div class="movie-body">
+              <div class="movie-body-top">
+                <span class="genre-tag">ANIMATION • 2025</span>
+                <span class="rating-badge">★★★★★ 4.8/5</span>
+              </div>
+              <h2 class="movie-title">Lanterns Over Harbor Town</h2>
+              <p class="movie-desc">
+                Hand-painted watercolor backgrounds bring this cozy
+                coming-of-age tale to life. Warm, funny, and inspiring for
+                viewers of all ages.
+              </p>
+              <div class="movie-footer">
+                Reviewed by Leo T. • Runtime: 1h 42m
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="movie-banner banner-drama" aria-hidden="true">🎞️</div>
+            <div class="movie-body">
+              <div class="movie-body-top">
+                <span class="genre-tag">DRAMA • 2023</span>
+                <span class="rating-badge">★★★★☆ 4.3/5</span>
+              </div>
+              <h2 class="movie-title">The Midnight Symphony</h2>
+              <p class="movie-desc">
+                Follows a high school jazz ensemble preparing for their final
+                regional competition. Stellar performances and toe-tapping
+                musical numbers.
+              </p>
+              <div class="movie-footer">
+                Reviewed by Nadia R. • Runtime: 2h 01m
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="movie-banner banner-doc" aria-hidden="true">🌲</div>
+            <div class="movie-body">
+              <div class="movie-body-top">
+                <span class="genre-tag">DOCUMENTARY • 2024</span>
+                <span class="rating-badge">★★★★★ 4.7/5</span>
+              </div>
+              <h2 class="movie-title">Echoes of the Red Cedar</h2>
+              <p class="movie-desc">
+                Quietly powerful documentary following local woodworkers and
+                forest stewards across generations. Thoughtful interviews and
+                calm pacing make it easy to sink into.
+              </p>
+              <div class="movie-footer">
+                Reviewed by Kenji H. • Runtime: 1h 48m
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="movie-banner banner-romance" aria-hidden="true">⛴️</div>
+            <div class="movie-body">
+              <div class="movie-body-top">
+                <span class="genre-tag">ROMANCE • 2025</span>
+                <span class="rating-badge">★★★★☆ 4.5/5</span>
+              </div>
+              <h2 class="movie-title">Paper Boats at Dusk</h2>
+              <p class="movie-desc">
+                Two strangers keep crossing paths at a late-night ferry terminal
+                before rainy season ends. Tender dialogue and subtle humor keep
+                the story grounded and warm.
+              </p>
+              <div class="movie-footer">
+                Reviewed by Mei L. • Runtime: 1h 57m
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="movie-banner banner-action" aria-hidden="true">🔥</div>
+            <div class="movie-body">
+              <div class="movie-body-top">
+                <span class="genre-tag">ACTION • 2023</span>
+                <span class="rating-badge">★★★★☆ 4.2/5</span>
+              </div>
+              <h2 class="movie-title">Iron &amp; Ash</h2>
+              <p class="movie-desc">
+                Gritty survival thriller set inside an abandoned coastal foundry
+                during a storm. Practical stunts and tight editing keep the
+                tension steady without feeling rushed.
+              </p>
+              <div class="movie-footer">
+                Reviewed by Tariq N. • Runtime: 2h 04m
+              </div>
+            </div>
+          </article>
+
+          <article class="movie-card">
+            <div class="movie-banner banner-fantasy" aria-hidden="true">🕰️</div>
+            <div class="movie-body">
+              <div class="movie-body-top">
+                <span class="genre-tag">FANTASY • 2025</span>
+                <span class="rating-badge">★★★★★ 4.6/5</span>
+              </div>
+              <h2 class="movie-title">The Clockmaker's Ledger</h2>
+              <p class="movie-desc">
+                An old repair shop holds pocket watches that gently nudge time
+                by a few minutes. Imaginative world-building with a bittersweet,
+                memorable closing act.
+              </p>
+              <div class="movie-footer">
+                Reviewed by Sofia V. • Runtime: 1h 51m
+              </div>
+            </div>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        &copy; 2026 Page &amp; Reel — Movie &amp; Book Review Club | Read More,
+        Watch Together 🎬 📖
+      </p>
+    </footer>
+  </body>
+</html>

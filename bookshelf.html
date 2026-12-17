@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Shelf — Page &amp; Reel Club</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family:
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        background-color: #f7f5f0;
+        color: #1c2536;
+        line-height: 1.55;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Header & Navigation */
+      .site-header {
+        background-color: #1c2536;
+        color: #ffffff;
+        padding: 24px 0;
+        text-align: center;
+      }
+
+      .site-header h1 {
+        font-size: 1.7rem;
+        font-weight: 700;
+      }
+
+      .subtitle {
+        color: #cbd5e1;
+        font-size: 0.9rem;
+        margin: 4px 0 18px;
+      }
+
+      .nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .nav a {
+        color: #e2e8f0;
+        text-decoration: none;
+        font-size: 0.9rem;
+        font-weight: 600;
+        padding: 6px 14px;
+        border-radius: 6px;
+      }
+
+      .nav a:hover {
+        background-color: rgba(255, 255, 255, 0.12);
+      }
+
+      .nav a.active {
+        background-color: #ffffff;
+        color: #1c2536;
+      }
+
+      /* Main Content */
+      .main-content {
+        flex: 1;
+        padding-top: 32px;
+        padding-bottom: 48px;
+      }
+
+      section + section {
+        margin-top: 36px;
+      }
+
+      h2 {
+        font-size: 1.25rem;
+        margin-bottom: 16px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid #e2ddd3;
+      }
+
+      /* Currently Reading Card */
+      .book-card {
+        background-color: #ffffff;
+        border: 1px solid #e5e0d5;
+        border-left: 5px solid #d97706;
+        border-radius: 10px;
+        padding: 22px;
+      }
+
+      .book-badge {
+        display: inline-block;
+        background-color: #fef3c7;
+        color: #b45309;
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        padding: 3px 10px;
+        border-radius: 999px;
+        margin-bottom: 8px;
+      }
+
+      .book-card h3 {
+        font-size: 1.2rem;
+      }
+
+      .author {
+        color: #64748b;
+        font-size: 0.9rem;
+        margin-bottom: 10px;
+      }
+
+      .description {
+        color: #334155;
+        font-size: 0.95rem;
+        margin-bottom: 16px;
+      }
+
+      .progress-info {
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: #b45309;
+        margin-bottom: 6px;
+      }
+
+      .progress-track {
+        width: 100%;
+        height: 9px;
+        background-color: #e2e8f0;
+        border-radius: 999px;
+        overflow: hidden;
+      }
+
+      .progress-fill {
+        width: 68%;
+        height: 100%;
+        background-color: #d97706;
+        border-radius: 999px;
+      }
+
+      /* Reading List Table */
+      .table-box {
+        background-color: #ffffff;
+        border: 1px solid #e5e0d5;
+        border-radius: 10px;
+        overflow-x: auto;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.92rem;
+      }
+
+      thead {
+        background-color: #1c2536;
+        color: #ffffff;
+      }
+
+      th,
+      td {
+        padding: 13px 16px;
+        text-align: left;
+        border-bottom: 1px solid #eeeae2;
+      }
+
+      tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      tbody tr:hover {
+        background-color: #faf8f4;
+      }
+
+      .title-col {
+        font-weight: 600;
+        color: #1c2536;
+      }
+
+      .tag {
+        display: inline-block;
+        background-color: #f1f5f9;
+        color: #334155;
+        font-size: 0.8rem;
+        font-weight: 600;
+        padding: 2px 10px;
+        border-radius: 999px;
+      }
+
+      .rating-col {
+        font-weight: 700;
+        color: #b45309;
+        white-space: nowrap;
+      }
+
+      /* Footer */
+      .site-footer {
+        background-color: #1c2536;
+        color: #cbd5e1;
+        text-align: center;
+        padding: 16px 0;
+        font-size: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>Page &amp; Reel Club</h1>
+        <p class="subtitle">
+          Book Shelf — Current Read &amp; Club Reading List
+        </p>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="reviews.html">Movie Reviews</a>
+          <a href="bookshelf.html" class="active">Book Shelf</a>
+          <a href="suggest.html">Suggest a Title</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <section class="current-read">
+        <h2>Currently Reading</h2>
+        <div class="book-card">
+          <div class="book-badge">ACTIVE READ</div>
+          <h3>The Midnight Botanicals</h3>
+          <p class="author">by Marcus Cole</p>
+          <p class="description">
+            A cozy fantasy mystery set inside a Victorian conservatory where
+            rare night-blooming plants hold clues to a missing botanist.
+          </p>
+          <div class="progress-info">
+            <span>Reading Progress</span>
+            <span>68% (230 / 340 pages)</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reading-list">
+        <h2>Club Reading List</h2>
+        <div class="table-box">
+          <table>
+            <thead>
+              <tr>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Genre</th>
+                <th>Rating</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="title-col">Letters from Maple Harbor</td>
+                <td>Hannah Lin</td>
+                <td><span class="tag">Fiction</span></td>
+                <td class="rating-col">4.8 / 5</td>
+              </tr>
+              <tr>
+                <td class="title-col">Orbit of Quiet Stars</td>
+                <td>Devon Brooks</td>
+                <td><span class="tag">Sci-Fi</span></td>
+                <td class="rating-col">4.7 / 5</td>
+              </tr>
+              <tr>
+                <td class="title-col">The Baker Street Postscript</td>
+                <td>Clara Sterling</td>
+                <td><span class="tag">Mystery</span></td>
+                <td class="rating-col">4.5 / 5</td>
+              </tr>
+              <tr>
+                <td class="title-col">Notes from a Small Mountain</td>
+                <td>Kenji Takahashi</td>
+                <td><span class="tag">Memoir</span></td>
+                <td class="rating-col">4.9 / 5</td>
+              </tr>
+              <tr>
+                <td class="title-col">The Paper Cartographer</td>
+                <td>Sofia Alvarez</td>
+                <td><span class="tag">Historical</span></td>
+                <td class="rating-col">4.4 / 5</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Page &amp; Reel Club — Book Shelf</p>
+      </div>
+    </footer>
+  </body>
+</html>

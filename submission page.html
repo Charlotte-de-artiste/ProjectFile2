@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="submission page.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<!DOCTYPE html>
+<html lang="en">
+  <title>Page & Reel Club — Suggest a Title</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>🎬 Page & Reel Club 📖</h1>
+    <p class="tagline">Where Great Stories Meet Honest Reviews — Movies & Books</p>
+    <nav class="main-nav">
+      <a href="#">Home</a>
+      <a href="#">Movie Reviews</a>
+      <a href="#">Book Shelf</a>
+      <a href="#" class="active">Suggest a Title</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Suggest Our Next Movie or Book</h2>
+    <p class="intro">
+      Have a favorite film or page-turner you think the club should feature next month? Submit your recommendation below!
+    </p>
+
+    <form class="suggestion-card" action="#" method="post">
+      <div class="form-group">
+        <label for="user-name">Your Name:</label><br>
+        <input type="text" id="user-name" name="user-name" placeholder="e.g., Maya Patel" required />
+      </div>
+<br>
+      <div class="form-group">
+        <label>Media Type:</label><br>
+        <div class="radio-box">
+          <label class="radio-option">
+            <input type="radio" name="media-type" value="movie" checked />
+            🎬 Movie
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="media-type" value="book" />
+            📖 Book
+          </label>
+        </div>
+      </div>
+<br>
+      <div class="form-group">
+        <label for="title">Movie or Book Title:</label><br>
+        <input type="text" id="title" name="title" placeholder="e.g., Spirited Away or The Hobbit" required />
+      </div>
+<br>
+      <div class="form-group">
+        <label for="genre">Genre:</label><br>
+        <select id="genre" name="genre">
+          <option value="scifi-fantasy">Sci-Fi & Fantasy</option>
+          <option value="drama">Drama</option>
+          <option value="mystery-thriller">Mystery & Thriller</option>
+          <option value="comedy">Comedy</option>
+          <option value="non-fiction">Non-Fiction</option>
+        </select>
+      </div>
+<br>
+      <div class="form-group">
+        <label for="reason">Why Do You Recommend It?</label><br>
+        <textarea
+          id="reason"
+          name="reason"
+          rows="4"
+          placeholder="Tell us what makes this story memorable (no major spoilers please!)..."
+          required
+        ></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Recommendation</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>2026 Page & Reel — Movie & Book Review Club | Read More, Watch Together 🎬📖</p>
+  </footer>
+</body>
+</html>
+   
+
